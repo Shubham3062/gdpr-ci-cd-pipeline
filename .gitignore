@@ -1,0 +1,71 @@
+# -------------------
+# Python
+# -------------------
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# -------------------
+# Virtual Environment
+# -------------------
+venv/
+env/
+ENV/
+.venv/
+
+# -------------------
+# Flask / Application Secrets
+# -------------------
+.env
+instance/
+*.sqlite3
+*.db
+
+# -------------------
+# Logs
+# -------------------
+*.log
+logs/
+*.out
+
+# -------------------
+# Docker
+# -------------------
+docker-compose.override.yml
+*.pid
+*.swp
+*.swo
+
+docker-images/
+
+# -------------------
+# Editors / IDE
+# -------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# -------------------
+# OS Files
+# -------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------
+# Git / CI
+# -------------------
+*.bak
+*.orig
+*.tmp
+
+# -------------------
+# Coverage / Testing
+# -------------------
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
